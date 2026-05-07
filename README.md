@@ -2,11 +2,13 @@
 
 Projeto desenvolvido para a disciplina de **Arquitetura e Projeto de Software**.
 
-## Descrição
-
 Este projeto demonstra a implementação do padrão comportamental **Template Method**, que tem como objetivo definir o esqueleto de um algoritmo na classe base, deixando que as subclasses implementem partes específicas sem alterar a estrutura geral do algoritmo.
 
 O padrão foi aplicado para modelar o **cálculo de IPVA de veículos**. A classe abstrata `Veiculo` define o método template `getInfo()`, que internamente chama `calcularIPVA()` — método abstrato implementado de forma diferente por cada tipo de veículo.
+
+## Diagrama de Classes:
+
+<img width="1080" height="696" alt="Image" src="https://github.com/user-attachments/assets/7efde20a-1438-4d45-b4b0-f1f806ad3357" />
 
 ## Estrutura
 
